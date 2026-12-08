@@ -2,7 +2,7 @@
 
 # Nick Zentz
 
-**Software Engineer & Business Development Manager @ Duck Software LLC**
+**Software Engineer & Business Development Manager @ Duck Software LLC**<br>
 **Founder of Scythe Studios**
 
 I build full-stack web apps, mobile apps, AI agent systems and Roblox games, usually in phases that ship and get verified one step at a time.
