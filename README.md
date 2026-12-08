@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Nick
 
-<!--
-**Nzentz/Nzentz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer & Business Development Manager at **Duck Software LLC**,
+a software engineering and technology consulting firm founded in 2019.
 
-Here are some ideas to get you started:
+## What we build at Duck Software
+- Custom software and full-stack web applications
+- Native iOS and Android apps and progressive web apps
+- APIs, integrations, cloud infrastructure and automation
+- Modernization and website redevelopment
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Get in touch
+Interested in working with Duck Software? Reach out through GitHub
+or connect with me on LinkedIn.
